@@ -1,0 +1,5 @@
+    . /etc/bash_completion
+  fi
+fi
+export DB_USER="admin"
+export DB_PASS="secret123"
