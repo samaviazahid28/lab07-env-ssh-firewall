@@ -1,0 +1,3 @@
+After reconnecting:
+DB_USER=
+DB_PASS=
