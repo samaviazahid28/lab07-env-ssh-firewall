@@ -1,0 +1,9 @@
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/samaviazahid28
+
+Welcome script location:
+/home/samaviazahid28/welcome
+
+Testing welcome from /tmp:
+Welcome to Cloud Computing Lab!
+User: samaviazahid28
+Home: /home/samaviazahid28
